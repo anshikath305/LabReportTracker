@@ -28,3 +28,4 @@ uploads/
 .dist/
 apks.json
 backend/data/swasthya_db.json
+ai_service/.env
