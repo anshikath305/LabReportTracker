@@ -21,3 +21,10 @@ service-account*.json
 **/service-account*.json
 uploads/
 **/uploads/
+
+# IDE and Project specific
+.idea/
+.vscode/
+.dist/
+apks.json
+backend/data/swasthya_db.json

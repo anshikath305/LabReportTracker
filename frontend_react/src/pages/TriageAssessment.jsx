@@ -11,7 +11,7 @@ import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSwitcher from '../components/LanguageSwitcher';
 
-const N8N_TRIAGE_WEBHOOK = 'https://saadkhan104.app.n8n.cloud/webhook/631f6768-d50b-4010-b06c-062e97503bd3';
+const N8N_TRIAGE_WEBHOOK = import.meta.env.VITE_N8N_TRIAGE_WEBHOOK_URL;
 
 const QUICK_DANGER_TAGS = [
     "Severe Headache",

@@ -28,7 +28,7 @@ const QUICK_ACTIONS = [
     { label: '🛡️ Antibiotic Safety', query: 'Can I take antibiotics for viral cold?', color: '#475569', bg: '#f1f5f9' }
 ];
 
-const DEFAULT_N8N_URL = 'https://saadkhan104.app.n8n.cloud/webhook/78c07e24-c57c-4e71-8f21-ed98b5d3c73a';
+const DEFAULT_N8N_URL = import.meta.env.VITE_N8N_WEBHOOK_URL;
 const STORAGE_N8N_URL = 'swasthya_n8n_webhook_url';
 const STORAGE_AI_MODE = 'swasthya_ai_mode'; // 'online' | 'offline'
 

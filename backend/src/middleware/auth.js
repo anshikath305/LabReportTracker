@@ -39,10 +39,6 @@ module.exports = async (req, res, next) => {
     if (token) {
         const knownSecrets = [
             config.jwtSecret,
-            'healthnexus-enterprise-secret-key-production-2026',
-            'healthnexus-supabase-secret-2026',
-            'swasthya_super_secret_jwt_key_2026_production',
-            'swasthya_dev_jwt_secret_key_2026',
             process.env.SUPABASE_JWT_SECRET
         ].filter(Boolean);
 

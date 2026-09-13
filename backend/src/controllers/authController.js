@@ -675,12 +675,7 @@ exports.refreshToken = async (req, res) => {
     if (!refreshToken) return res.status(401).json({ error: "Refresh token required" });
 
     try {
-        let decoded;
-        try {
-            decoded = jwt.verify(refreshToken, config.jwtSecret);
-        } catch (e) {
-            decoded = jwt.verify(refreshToken, 'healthnexus-supabase-secret-2026');
-        }
+        const decoded = jwt.verify(refreshToken, config.jwtSecret);
         const user = await dbService.getUser(decoded.id);
 
         if (!user) return res.status(403).json({ error: "Invalid refresh token" });

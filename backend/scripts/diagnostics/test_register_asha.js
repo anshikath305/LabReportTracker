@@ -5,10 +5,10 @@ const supabase = require('../../src/config/supabaseClient');
 const dbService = require('../../src/services/supabaseService');
 
 async function testAshaRegistration() {
-    const testEmail = 'sumitratna@gmail.com';
-    const testPassword = 'password123';
-    const testName = 'Sumitra Ratna (ASHA)';
-    const testPhone = '9876543299';
+    const testEmail = process.env.TEST_ASHA_EMAIL || 'test-asha@example.com';
+    const testPassword = process.env.TEST_ASHA_PASSWORD || 'temporary-password';
+    const testName = 'Test ASHA User';
+    const testPhone = '9999999999';
 
     console.log('Testing ASHA registration with Supabase for:', testEmail);
 
